@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d5f5ceb3.css",
+    "main.js": "/static/js/main.c0a33fea.js",
+    "static/media/background1.png": "/static/media/background1.ae3e3ffbf96c42d00780.png",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.d5f5ceb3.css",
+    "static/js/main.c0a33fea.js"
+  ]
+}
